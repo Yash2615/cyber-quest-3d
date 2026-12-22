@@ -26,3 +26,10 @@ HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128 (MIT licence), a
 
 - Progress is saved in your browser only. It does not sync between devices.
 - Quiz answers are inside the page source, so the certificate is for practice and is not an accredited qualification.
+
+## Author
+
+**Yash Prashant Kulkarni**
+
+- LinkedIn: https://www.linkedin.com/in/yash-kulkarni-6903393b3
+- Email: yashkulkarnii8180@gmail.com
