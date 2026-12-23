@@ -6,6 +6,10 @@ A browser game for learning cybersecurity from beginner to advanced, with a 3D w
 
 ## Features
 
+- Story adventure against the Bug Mafia: 7 missions with animated 3D characters
+- 7 boss battles built on defensive puzzles
+- Target-shooting quizzes with timers and combos
+- Skill tree, collectible cards, daily and weekly challenges, and a secret mission
 - 13 learning levels with lessons, missions and quizzes (70% to pass)
 - 3D world map and 3D networking simulator built with Three.js
 - Practice labs: Linux terminal, SOC alerts, log analysis, phishing, malware reports, ethical hacking, incident response and more
@@ -20,7 +24,7 @@ Download `index.html` and open it in a modern browser. No installation or server
 
 ## Built with
 
-HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128 (MIT licence), all in one file.
+HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128 (MIT licence) and [GSAP](https://gsap.com/) 3.12, all in one file.
 
 ## Good to know
 
